@@ -1,4 +1,4 @@
-# Olá, eu sou [seu nome]
+# Olá, eu sou Neilson
 
 Desenvolvedor full-stack com foco em backend robusto e front-end claro. Trabalho com **Laravel**, **React** e **TypeScript**, integrações (APIs, SQL Server, LDAP) e ambientes **Docker**. Gosto de código que não quebra o que já funciona e de documentar o que importa.
 
@@ -26,8 +26,8 @@ Desenvolvedor full-stack com foco em backend robusto e front-end claro. Trabalho
 
 ## Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/seu-perfil)
-[![Email](https://img.shields.io/badge/Email-gray?style=flat-square&logo=gmail&logoColor=white)](mailto:seu@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/neilsonlima)
+[![Email](https://img.shields.io/badge/Email-gray?style=flat-square&logo=gmail&logoColor=white)](mailto:neilsonlima@gmail.com)
 
 ---
 
