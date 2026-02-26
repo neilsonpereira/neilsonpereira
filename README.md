@@ -26,7 +26,7 @@ Desenvolvedor full-stack com foco em backend robusto e front-end claro. Trabalho
 
 ## Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/neilsonlima)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/neilson-lima/)
 [![Email](https://img.shields.io/badge/Email-gray?style=flat-square&logo=gmail&logoColor=white)](mailto:neilsonlima@gmail.com)
 
 ---
